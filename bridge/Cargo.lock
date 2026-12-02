@@ -95,7 +95,7 @@ dependencies = [
  "embedded-io 0.7.1",
  "embedded-io-async 0.7.0",
  "futures-intrusive",
- "heapless 0.8.0",
+ "heapless 0.9.3",
 ]
 
 [[package]]
@@ -473,13 +473,14 @@ dependencies = [
 
 [[package]]
 name = "edge-nal-embassy"
-version = "0.9.0"
+version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "79ad23a63d41bdda528a3b725ae9119ce58abeea265b41fc7f8b254c8d07b2a2"
+checksum = "21ebe43a0566277ca53a9642e68bf2762db6bf06612bab54fcd0000207b54ddd"
 dependencies = [
  "edge-nal",
  "embassy-futures",
  "embassy-net",
+ "embassy-time",
  "embedded-io-async 0.7.0",
 ]
 
